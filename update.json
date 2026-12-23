@@ -13,7 +13,7 @@
     "http3",
     "initial packet"
   ],
-  "latest": "v0.3.1",
+  "latest": "v0.3.2",
   "versions": {
     "v0.2.1": {
       "url": "https://github.com/conkiubebong/tigr-quic/releases/download/v0.2.1/tigr-quic-v0.2.1.zip",
@@ -31,6 +31,12 @@
       "url": "https://github.com/conkiubebong/tigr_quic/releases/download/v0.3.1/tigr_quic-v0.3.1.zip",
       "sha256": "34c9f49857a6a211985690f7544c5239e7f00c9acfbdf34e22474bfda289553f",
       "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.3.2": {
+      "url": "https://github.com/conkiubebong/tigr_quic/releases/download/v0.3.2/tigr_quic-v0.3.2.zip",
+      "sha256": "531a2dcbd4778446896db373640d9525961805481175d60bba34c86503f9cb6f",
+      "date": "2026-12-24",
       "dependencies": {}
     }
   },
