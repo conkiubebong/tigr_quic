@@ -31,4 +31,4 @@ main()
 | `packet` | build and read an Initial-style long header | [Long packet headers](tigr_quic/docs/long-header.md) |
 | `tigr_quic` | both of the above (from the next release) | [Index](tigr_quic/docs/README.md) |
 
-Full documentation: [tigr_quic/docs/README.md](tigr_quic/docs/README.md). Release metadata: [update.json](update.json). Module map: [MODULE_MAP.md](tigr_quic/MODULE_MAP.md). Licence: [LICENSE](tigr_quic/LICENSE).
+Full documentation: [tigr_quic/docs/README.md](tigr_quic/docs/README.md). Release metadata: [update.json](update.json). Module map: [MODULE_MAP.md](tigr_quic/MODULE_MAP.md). Licence: [LICENSE](tigr_quic/LICENSE); upstream notice for the parts ported from aioquic in [LICENSE-UPSTREAM](tigr_quic/LICENSE-UPSTREAM).
